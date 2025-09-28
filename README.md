@@ -4,6 +4,14 @@ A simple and easy-to-use Python wrapper for popular LLM APIs (OpenAI, Anthropic,
 
 ## Installation
 
+[uv](https://docs.astral.sh/uv/) is recommended for managing and installing packages in isolated environments.
+
+```bash
+uv add simple-llm-api
+```
+
+You can also install it using pip:
+
 ```bash
 pip install simple-llm-api
 ```
@@ -15,6 +23,7 @@ pip install simple-llm-api
 - 🏠 Local LLM support (run locally hosted models on your own machine)
 - 🚀 Easy to use with minimal configuration
 - ⚙️ Customizable parameters for each provider
+- 🔧 **kwargs support for additional API parameters
 
 ## Quick Start
 
@@ -81,9 +90,9 @@ response = openai.simple_request("Hi!")
 print(response)
 ```
 
-## Easy Advanced Usage
+## Advanced Usage
 
-Each API wrapper supports various parameters for customizing the response:
+Each API wrapper supports various parameters for customizing the response, plus **kwargs for additional API-specific parameters:
 
 ### OpenAI
 ```python
@@ -150,10 +159,6 @@ The library includes custom exceptions for each API:
 - `MistralError`: MistralAPI Error
 - `DeepSeekError`: DeepSeekAPI Error
 
-## Requirements
-
-- requests>=2.32.3
-
 ## Disclaimer
 
 This software is provided "as is" without any warranty. The authors are not responsible for any problems that may happen when you use this software.
@@ -173,3 +178,4 @@ This project is licensed under the [MIT](https://choosealicense.com/licenses/mit
 - [GitHub Repository](https://github.com/SoAp9035/simple-llm-api)
 - [PyPI Package](https://pypi.org/project/simple-llm-api/)
 - [Buy Me a Coffee](https://buymeacoffee.com/soap9035/)
+- [Visit My Website](https://ahmetburhan.com/)
